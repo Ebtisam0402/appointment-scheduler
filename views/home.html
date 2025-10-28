@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Scheduler</title>
+
+    <script src="js/appointment.js"defer></script>
+ 
+    <!-- stylesheet -->
+      <link rel="stylesheet" href="styles/appointment-style.css">
+</head>
+<body>
+    <main>
+        <h1>Appointment Scheduler</h1>
+
+        <form id="form" action="submit" method="POST" >
+            <fieldset>
+			<label for="fname">First name:</label><br />
+			<input type="text" id="fname" name="fname" /><br />
+			<span id="err-fname" class="error">First name cannot be empty</span><br />
+
+			<label for="lname">Last name:</label><br />
+			<input type="text" id="lname" name="lname" /><br />
+			<span id="err-lname" class="error">Last name cannot be empty</span><br />
+
+			<label for="date">Date:</label><br />
+			<input type="date" id="date" name="date"><br />
+
+            <label for="time">Time:</label><br />
+			<input type="time" id="time" name="time"><br /><br>
+			
+            <button type="submit" id="submit-btn">Submit</button>
+     </fieldset>
+        </form>
+    </main>
+
+
+    
+</body>
+</html>
